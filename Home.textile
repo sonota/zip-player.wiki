@@ -41,7 +41,7 @@ $ ruby zip-player.rb fooalbum.zip
 <pre>
 $ chmod u+x zip-player.rb
 $ ln -s zip-player.rb /home/USER/bin/
-$ zip-player fooalbum.zip
+$ zip-player.rb fooalbum.zip
 </pre>
 
 
