@@ -9,7 +9,7 @@ h1. 必要なもの
 
 Ruby と mplayer がインストールされている必要があります。
 Ruby のライブラリ id3lib, "Zip/Ruby":http://zipruby.rubyforge.org/ などが必要です。
-適宜 apt や gem でインストールしてください。
+適宜 apt や gem などでインストールしてください。
 
 h1. 使い方
 
