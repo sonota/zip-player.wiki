@@ -1,1 +1,26 @@
-Welcome to the zip-player wiki!
+!http://github.com/sonota/zip-player/raw/65aa979d67af3374f88b5d01feaf6e1f8d5e887f/screenshot.png!
+
+h1. 概要
+
+Linux で mp3 を zip にまとめたアルバムをいい感じで再生してくれるオーディオプレイヤーが見つけられなかったので作りました。
+再生用バックエンドに mplayer を使っています。
+
+h1. 使い方
+
+<pre>
+$ ruby zip-player.rb fooalbum.zip
+</pre>
+
+パスの通っているディレクトリにシンボリックリンクを張るなどして使ってください。
+
+<pre>
+$ ln -s zip-mplayer.rb /home/USER/bin/
+$ zip-player fooalbum.zip
+</pre>
+
+h1. その他
+
+* アルバム情報編集機能付き。
+* アルバム情報を読み、ライセンスを表示、一時配布元URLをブラウザで開く。
+* Ogg Vorbis にもそのうち対応する予定
+* "Ruby/MPlayer":http://www.kokone.to/~kyun/hiki/hiki.cgi?Ruby%2FMPlayer を使わせていただきました。ありがとうございます。
