@@ -1,17 +1,25 @@
 !http://dl.getdropbox.com/u/217014/fixed-data/screenshot-20090809.png!
 
-h1. 概要
+h1. Overview / 概要
+
+Player for zip-archived music album written with Ruby.
+GUI: Ruby/Tk
+Backend: mplayer
 
 mp3 を zip にまとめたアルバムをいい感じで再生してくれる、Linuxで動くオーディオプレイヤーが見つけられなかったので作りました。
 再生用バックエンドは mplayer、 GUI は Ruby/Tk です。
 
-h1. 必要なもの
+h1. Requirement / 必要なもの
+
+Ruby 1.8
+mplayer
+gem install: id3lib, zipruby, etc.
 
 Ruby と mplayer がインストールされている必要があります。
 Ruby のライブラリ id3lib, zipruby などが必要です。
 適宜 apt や gem などでインストールしてください。
 
-h1. 使い方
+h1. Usage / 使い方
 
 <pre>
 $ ruby zip-player.rb fooalbum.zip
@@ -24,7 +32,7 @@ $ ln -s zip-player.rb /home/USER/bin/
 $ zip-player fooalbum.zip
 </pre>
 
-h1. ダウンロード
+h1. Download / ダウンロード
 
 "http://github.com/sonota/zip-player/tree/master":http://github.com/sonota/zip-player/tree/master
 ここの「download」ボタンからどうぞ。
@@ -35,4 +43,4 @@ h1. その他
 * アルバム情報を読み、ライセンスを表示、一時配布元URLをブラウザで開く。
 * Ogg Vorbis にもそのうち対応する予定
 * "Ruby/MPlayer":http://www.kokone.to/~kyun/hiki/hiki.cgi?Ruby%2FMPlayer を使わせていただきました。ありがとうございます。
-* 開発環境: Ubuntu Studio 8.04 / ruby 1.8.6 (2007-09-24 patchlevel 111) [i486-linux]
+* 開発環境: Ubuntu Linux 9.04 / ruby 1.8.7 (2008-08-11 patchlevel 72) [i486-linux]
