@@ -5,6 +5,12 @@ h1. 概要
 Linux で mp3 を zip にまとめたアルバムをいい感じで再生してくれるオーディオプレイヤーが見つけられなかったので作りました。
 再生用バックエンドに mplayer を使っています。
 
+h1. 必要なもの
+
+Ruby と mplayer がインストールされている必要があります。
+Ruby のライブラリ id3lib, zip-ruby などが必要です。
+適宜 apt や gem でインストールしてください。
+
 h1. 使い方
 
 <pre>
@@ -22,7 +28,6 @@ h1. ダウンロード
 
 "http://github.com/sonota/zip-player/tree/master":http://github.com/sonota/zip-player/tree/master
 ここの「ダウンロード」ボタンからどうぞ。
-
 
 h1. その他
 
