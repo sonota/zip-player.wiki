@@ -27,7 +27,7 @@ $ zip-player fooalbum.zip
 h1. ダウンロード
 
 "http://github.com/sonota/zip-player/tree/master":http://github.com/sonota/zip-player/tree/master
-ここの「ダウンロード」ボタンからどうぞ。
+ここの「download」ボタンからどうぞ。
 
 h1. その他
 
