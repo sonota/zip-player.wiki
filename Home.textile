@@ -1,4 +1,4 @@
-!http://github.com/sonota/zip-player/raw/65aa979d67af3374f88b5d01feaf6e1f8d5e887f/screenshot.png!
+!http://dl.getdropbox.com/u/217014/fixed-data/screenshot-20090809.png!
 
 h1. 概要
 
@@ -17,6 +17,12 @@ $ ruby zip-player.rb fooalbum.zip
 $ ln -s zip-mplayer.rb /home/USER/bin/
 $ zip-player fooalbum.zip
 </pre>
+
+h1. ダウンロード
+
+"http://github.com/sonota/zip-player/tree/master":http://github.com/sonota/zip-player/tree/master
+ここの「ダウンロード」ボタンからどうぞ。
+
 
 h1. その他
 
