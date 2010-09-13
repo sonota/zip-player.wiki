@@ -35,3 +35,4 @@ h1. その他
 * アルバム情報を読み、ライセンスを表示、一時配布元URLをブラウザで開く。
 * Ogg Vorbis にもそのうち対応する予定
 * "Ruby/MPlayer":http://www.kokone.to/~kyun/hiki/hiki.cgi?Ruby%2FMPlayer を使わせていただきました。ありがとうございます。
+* 開発環境: Ubuntu Studio 8.04 + ruby 1.8.6 (2007-09-24 patchlevel 111) [i486-linux]
