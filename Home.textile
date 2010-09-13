@@ -2,7 +2,7 @@
 
 h1. Overview / 概要
 
-Player for zip-archived music album written with Ruby.
+Player for zip-archived music album written in Ruby.
 GUI: Ruby/Tk
 Backend: mplayer
 
