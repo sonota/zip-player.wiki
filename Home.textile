@@ -35,9 +35,11 @@ h1. Usage / 使い方
 $ ruby zip-player.rb fooalbum.zip
 </pre>
 
+実行権限を与えて
 パスの通っているディレクトリにシンボリックリンクを張るなどして使ってください。
 
 <pre>
+$ chmod u+x zip-player.rb
 $ ln -s zip-player.rb /home/USER/bin/
 $ zip-player fooalbum.zip
 </pre>
