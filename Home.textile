@@ -8,7 +8,7 @@ Linux で mp3 を zip にまとめたアルバムをいい感じで再生して�
 h1. 必要なもの
 
 Ruby と mplayer がインストールされている必要があります。
-Ruby のライブラリ id3lib, zip-ruby などが必要です。
+Ruby のライブラリ id3lib, "Zip/Ruby":http://zipruby.rubyforge.org/ などが必要です。
 適宜 apt や gem でインストールしてください。
 
 h1. 使い方
