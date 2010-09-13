@@ -8,7 +8,7 @@ mp3 を zip にまとめたアルバムをいい感じで再生してくれる�
 h1. 必要なもの
 
 Ruby と mplayer がインストールされている必要があります。
-Ruby のライブラリ id3lib, aipruby などが必要です。
+Ruby のライブラリ id3lib, zipruby などが必要です。
 適宜 apt や gem などでインストールしてください。
 
 h1. 使い方
@@ -20,7 +20,7 @@ $ ruby zip-player.rb fooalbum.zip
 パスの通っているディレクトリにシンボリックリンクを張るなどして使ってください。
 
 <pre>
-$ ln -s zip-mplayer.rb /home/USER/bin/
+$ ln -s zip-player.rb /home/USER/bin/
 $ zip-player fooalbum.zip
 </pre>
 
