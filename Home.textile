@@ -2,13 +2,13 @@
 
 h1. 概要
 
-Linux で mp3 を zip にまとめたアルバムをいい感じで再生してくれるオーディオプレイヤーが見つけられなかったので作りました。
-再生用バックエンドは mplayer で GUI は Ruby/Tk です。
+mp3 を zip にまとめたアルバムをいい感じで再生してくれる、Linuxで動くオーディオプレイヤーが見つけられなかったので作りました。
+再生用バックエンドは mplayer、 GUI は Ruby/Tk です。
 
 h1. 必要なもの
 
 Ruby と mplayer がインストールされている必要があります。
-Ruby のライブラリ id3lib, "Zip/Ruby":http://zipruby.rubyforge.org/ などが必要です。
+Ruby のライブラリ id3lib, aipruby などが必要です。
 適宜 apt や gem などでインストールしてください。
 
 h1. 使い方
