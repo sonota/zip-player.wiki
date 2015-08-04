@@ -20,18 +20,9 @@ cuesheet が埋め込まれた FLAC にも対応してみましたが、シー�
 
 h1. Requirement / 必要なもの
 
-Ruby 1.8
-mplayer
-gem install: id3lib, zipruby, etc.
-
-Ruby と mplayer がインストールされている必要があります。
-Ruby のライブラリ id3lib, zipruby などが必要です。
-適宜 apt や gem などでインストールしてください。
-
-h2. Ubuntu 14.04 LTS
-
 ```
-sudo apt-get install mplayer libtcltk-ruby libvorbis-dev libtag1-dev libtk-img
+# Ubuntu 14.04 LTS
+sudo apt-get install mplayer libtcltk-ruby libtk-img libvorbis-dev libtag1-dev
 ```
 
 h1. Usage / 使い方
