@@ -28,6 +28,11 @@ Ruby と mplayer がインストールされている必要があります。
 Ruby のライブラリ id3lib, zipruby などが必要です。
 適宜 apt や gem などでインストールしてください。
 
+h2. Ubuntu 14.04 LTS
+
+```
+sudo apt-get install mplayer libtcltk-ruby libvorbis-dev libtag1-dev libtk-img
+```
 
 h1. Usage / 使い方
 
